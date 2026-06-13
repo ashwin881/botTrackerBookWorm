@@ -1,0 +1,13 @@
+app = "bookworm-tracker"
+primary_region = "bom"   # Mumbai (good for India)
+
+[http_service]
+internal_port = 8080
+force_https = true
+
+[env]
+SPRING_PROFILES_ACTIVE = "prod"
+
+[[mounts]]
+source = "bookworm_data"
+destination = "/app/data"
