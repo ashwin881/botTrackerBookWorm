@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Bookworm Telegram Subscription</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+
+<h1>Bookworm Sci-Fi Tracker</h1>
+
+<p>
+    Subscribe to receive notifications whenever new science-fiction books
+    are added to The Bookworm.
+</p>
+
+<p>
+    <a th:href="'https://t.me/' + ${telegramBotUsername}"
+       target="_blank">
+        Open Telegram Bot
+    </a>
+</p>
+
+<p>
+    After opening the bot, press <b>/start</b>.
+</p>
+
+</body>
+</html>
